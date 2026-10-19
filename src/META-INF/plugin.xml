@@ -1,0 +1,12 @@
+<idea-plugin>
+  <id>local.iso-sensory.theme</id>
+  <name>ISO-SENSORY Theme</name>
+  <version>1.0.0</version>
+  <vendor>Nícolas Bordignon</vendor>
+  <description>Tema de acessibilidade visual ISO-SENSORY (paleta OKLCH de luminância fixa): interface e esquema de cores do editor.</description>
+  <idea-version since-build="241"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="iso-sensory" path="/themes/iso-sensory.theme.json"/>
+  </extensions>
+</idea-plugin>
